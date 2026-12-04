@@ -12,4 +12,5 @@ BindsTo=gamescope-session.service
 Upholds=steam-launcher.service
 
 Wants=ibus-gamescope.service
+Wants=gamescope-xbindkeys.service
 Wants=gamescope-mangoapp.service
