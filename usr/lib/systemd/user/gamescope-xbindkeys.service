@@ -1,0 +1,13 @@
+[Unit]
+Description=Xbindkeys for Gamescope session
+PartOf=graphical-session.target
+After=graphical-session.target
+ConditionPathExists=/usr/bin/xbindkeys
+ConditionPathExists=/etc/xbindkeysrc
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/xbindkeys -n -f /etc/xbindkeysrc
+EnvironmentFile=%t/gamescope-environment
+Slice=session.slice
+TimeoutStopSec=5
